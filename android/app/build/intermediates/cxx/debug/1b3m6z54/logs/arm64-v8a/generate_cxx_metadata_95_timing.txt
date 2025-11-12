@@ -1,0 +1,91 @@
+# C/C++ build system timings
+generate_cxx_metadata
+  create-invalidation-state 19ms
+  [gap of 25ms]
+generate_cxx_metadata completed in 50ms
+
+# C/C++ build system timings
+generate_cxx_metadata
+  create-invalidation-state 13ms
+  write-metadata-json-to-file 10ms
+generate_cxx_metadata completed in 39ms
+
+# C/C++ build system timings
+generate_cxx_metadata
+  [gap of 10ms]
+  create-invalidation-state 13ms
+  [gap of 19ms]
+generate_cxx_metadata completed in 42ms
+
+# C/C++ build system timings
+generate_cxx_metadata
+  [gap of 41ms]
+  create-invalidation-state 146ms
+  [gap of 69ms]
+  write-metadata-json-to-file 16ms
+generate_cxx_metadata completed in 275ms
+
+# C/C++ build system timings
+generate_cxx_metadata 30ms
+
+# C/C++ build system timings
+generate_cxx_metadata
+  create-invalidation-state 11ms
+  [gap of 20ms]
+generate_cxx_metadata completed in 36ms
+
+# C/C++ build system timings
+generate_cxx_metadata
+  create-invalidation-state 10ms
+  [gap of 21ms]
+generate_cxx_metadata completed in 36ms
+
+# C/C++ build system timings
+generate_cxx_metadata
+  create-invalidation-state 14ms
+  write-metadata-json-to-file 15ms
+generate_cxx_metadata completed in 39ms
+
+# C/C++ build system timings
+generate_cxx_metadata
+  create-invalidation-state 13ms
+  [gap of 21ms]
+generate_cxx_metadata completed in 39ms
+
+# C/C++ build system timings
+generate_cxx_metadata
+  [gap of 1426ms]
+  create-invalidation-state 1041ms
+  [gap of 1256ms]
+  write-metadata-json-to-file 100ms
+generate_cxx_metadata completed in 3824ms
+
+# C/C++ build system timings
+generate_cxx_metadata
+  [gap of 200ms]
+  create-invalidation-state 129ms
+  [gap of 754ms]
+  write-metadata-json-to-file 16ms
+generate_cxx_metadata completed in 1099ms
+
+# C/C++ build system timings
+generate_cxx_metadata
+  create-invalidation-state 32ms
+  [gap of 30ms]
+  write-metadata-json-to-file 13ms
+generate_cxx_metadata completed in 77ms
+
+# C/C++ build system timings
+generate_cxx_metadata
+  [gap of 26ms]
+  create-invalidation-state 31ms
+  [gap of 47ms]
+  write-metadata-json-to-file 15ms
+generate_cxx_metadata completed in 122ms
+
+# C/C++ build system timings
+generate_cxx_metadata
+  create-invalidation-state 19ms
+  [gap of 12ms]
+generate_cxx_metadata completed in 31ms
+

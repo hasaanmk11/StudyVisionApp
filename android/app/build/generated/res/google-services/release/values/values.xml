@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">417009013791-m5012f512l4626em85082q6desfk136c.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">417009013791</string>
+    <string name="google_api_key" translatable="false">AIzaSyBlDW-_EPFI4ehlyZCsvB1vp38eP9oJ3B8</string>
+    <string name="google_app_id" translatable="false">1:417009013791:android:2935fafb7c78ff831b312a</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBlDW-_EPFI4ehlyZCsvB1vp38eP9oJ3B8</string>
+    <string name="google_storage_bucket" translatable="false">studyvision-eff23.firebasestorage.app</string>
+    <string name="project_id" translatable="false">studyvision-eff23</string>
+</resources>

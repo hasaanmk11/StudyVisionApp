@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "417009013791",
+    "project_id": "studyvision-eff23",
+    "storage_bucket": "studyvision-eff23.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:417009013791:android:2935fafb7c78ff831b312a",
+        "android_client_info": {
+          "package_name": "com.hasanmk.studyvision"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "417009013791-7o4jtj621fdntbvssdu767c73ep7is1t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.hasanmk.studyvision",
+            "certificate_hash": "a5ae24ce60539b9076114d09dfb50c55a43cf2e8"
+          }
+        },
+        {
+          "client_id": "417009013791-m5012f512l4626em85082q6desfk136c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlDW-_EPFI4ehlyZCsvB1vp38eP9oJ3B8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "417009013791-m5012f512l4626em85082q6desfk136c.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

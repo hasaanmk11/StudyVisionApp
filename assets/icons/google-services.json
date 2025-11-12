@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "240188418963",
+    "project_id": "studyvision-f6993",
+    "storage_bucket": "studyvision-f6993.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:240188418963:android:29b62482a74e80def79666",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAz6yCBdbWxrY6MMjHnbm7grfFBRCX_oTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
