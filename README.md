@@ -29,16 +29,14 @@ I created this app to solve a real problem students face during remote learning 
 - Flutter  
 - Firebase (Auth, Firestore, Storage, FCM)  
 - Agora RTC SDK  
-- GetX (State Management)  
+- Bloc (State Management)  
 
 ---
 
 ## Future Improvements
-
-- Web & Desktop support  
 - Premium subscription and ads  
 - Advanced AI suggestions  
-- Gamification for student engagement  
+
 
 
 
