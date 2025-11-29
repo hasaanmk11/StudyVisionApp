@@ -10,7 +10,6 @@ This is a study collaboration app built with **Flutter** using **Firebase** for 
 - User Profiles (Edit profile, picture upload, gender, bio)
 - Create, Join, and Explore Rooms
 - Video & Voice Calls (Agora)
-- Screen Sharing
 - Private Chat and Room Chat
 - Notifications
 - AI Assistant for study help
@@ -35,7 +34,8 @@ I created this app to solve a real problem students face during remote learning 
 
 ## Future Improvements
 - Premium subscription and ads  
-- Advanced AI suggestions  
+- Advanced AI suggestions
+- Screen Sharing
 
 
 
