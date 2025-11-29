@@ -14,6 +14,8 @@ This is a study collaboration app built with **Flutter** using **Firebase** for 
 - Notifications
 - AI Assistant for study help
 - Admin Panel (Manage users, rooms, reports, and analytics)
+- Upload and access study materials (images)
+
 
 ---
 
